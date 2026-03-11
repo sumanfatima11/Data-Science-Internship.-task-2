@@ -1,19 +1,30 @@
-Task 2: Customer Segmentation Using Unsupervised Learning
-Objective
+# Customer Segmentation Using Unsupervised Learning
 
-Cluster customers based on their spending behavior and design marketing strategies for each segment.
+## Task 2: Customer Segmentation Based on Spending Habits
 
-Dataset
+### Objective
+Cluster customers based on their spending patterns and propose tailored marketing strategies for each segment.
 
-Mall Customers Dataset
+### Dataset
+[Mall Customers Dataset](https://www.kaggle.com/datasets/vjchoudhary7/customer-segmentation-tutorial-in-python)
 
-Work Performed
+### Work Performed
+- Conducted Exploratory Data Analysis (EDA) to understand customer behavior  
+- Applied K-Means Clustering to segment customers into distinct groups  
+- Used dimensionality reduction techniques (PCA, t-SNE) for cluster visualization  
+- Proposed marketing strategies specific to each identified customer segment  
 
-Conducted Exploratory Data Analysis (EDA)
+### Skills Gained
+- Unsupervised learning with K-Means  
+- Dimensionality reduction using PCA and t-SNE  
+- Customer segmentation and profiling  
+- Developing data-driven marketing strategies  
 
-Applied K-Means clustering
-
-Used PCA / t-SNE for cluster visualization
+### How to Run
+1. Clone this repository  
+2. Install required libraries:  
+```bash
+pip install pandas numpy matplotlib seaborn scikit-learn
 
 Identified different customer segments
 
